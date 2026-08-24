@@ -17,7 +17,7 @@
 html { scroll-behavior: smooth; background: var(--surface); }
 body { margin: 0; color: var(--ink); background: var(--surface); line-height: 1.55; }
 body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: .16; background-image: linear-gradient(rgba(167,227,111,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(167,227,111,.06) 1px, transparent 1px); background-size: 72px 72px; mask-image: linear-gradient(to bottom, black, transparent 70%); }
-img { display: block; max-width: 100%; height: auto; }
+img, video { display: block; max-width: 100%; height: auto; }
 a { color: var(--accent); text-underline-offset: .2em; }
 a:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; clip-path: inset(50%); }
@@ -49,7 +49,12 @@ h2 { font-size: clamp(2rem, 4vw, 3.6rem); }
 .hero-media { position: relative; width: 100%; min-width: 0; margin: 0; padding: .65rem .65rem 0; border: 1px solid rgba(167,227,111,.35); border-radius: 10px; background: #202523; box-shadow: 0 24px 70px rgba(0,0,0,.4); }
 .hero-media::before { content: "LOCAL PLAYER  /  READY"; display: block; padding: .35rem .35rem .55rem; color: var(--accent); font: 700 .68rem ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .12em; }
 .hero-media img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 5px; }
+.hero-media video { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 5px; background: #080a0a; }
 .hero-media figcaption { padding: .8rem .35rem .95rem; color: var(--muted); font-size: .82rem; }
+.google-play-action { display: inline-flex; align-items: center; min-height: 3rem; border-radius: 6px; }
+.google-play-action:hover { opacity: .9; }
+.google-play-badge { width: 10rem; height: auto; }
+.closing .google-play-action { margin-top: 1.6rem; }
 .hero-proof { display: flex; flex-wrap: wrap; gap: .55rem .9rem; margin-top: 2rem; color: var(--muted); font-size: .78rem; }
 .hero-proof-item { display: inline-flex; align-items: center; gap: .4rem; }
 .hero-proof-item::before { content: ""; width: .42rem; height: .42rem; border-radius: 50%; background: var(--accent); }
