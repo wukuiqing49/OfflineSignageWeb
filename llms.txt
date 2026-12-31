@@ -23,3 +23,5 @@ OfflineSignage is a standalone, local-first digital signage player and digital m
 - Android tablets & repurposed mobile phones
 
 - FAQ: https://offlinesignage.pages.dev/faq.html
+
+Pricing: 7-day full-feature local trial after first launch; then free mode (up to 10 media resources, 1 playlist, basic playback) or Pro subscription / one-time lifetime unlock for unlimited resources, advanced content and multi-device use.
