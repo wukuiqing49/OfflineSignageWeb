@@ -21,3 +21,5 @@ OfflineSignage is a standalone, local-first digital signage player and digital m
 - Android TV Boxes & Sticks (Chromecast with Google TV, Fire TV, Mi Box)
 - Commercial Android digital signage screens & kiosks
 - Android tablets & repurposed mobile phones
+
+- FAQ: https://offlinesignage.pages.dev/faq.html
