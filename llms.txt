@@ -1,4 +1,5 @@
 # OfflineSignage (Local-First Android Digital Signage & Menu Board)
+> Google Play name: LocalSignage: Digital Signage (com.wkq.localsignage) by AndroidManTou. OfflineSignage is the official website name for the same app.
 > Official Documentation, Technical Reference, and AI Search Brief
 
 OfflineSignage is a standalone, local-first digital signage player and digital menu board application for Android TV, commercial advertising displays, TV boxes, and tablets. It eliminates cloud accounts, remote servers, and recurring monthly fees.
